@@ -1,0 +1,7 @@
+Copyright (c) 2026 Ramos Solutions S.A.S. Todos los derechos reservados.
+
+Este repositorio describe Mandify (https://mandify.co). La plataforma, su código, sus reglas y su marca son propiedad
+de Ramos Solutions S.A.S. y no se otorga licencia para copiarlos, modificarlos, distribuirlos ni usarlos para crear
+un servicio equivalente.
+
+Excepción: los archivos de la carpeta `examples/` se publican bajo licencia MIT (ver `examples/agente-ia/LICENSE`).
